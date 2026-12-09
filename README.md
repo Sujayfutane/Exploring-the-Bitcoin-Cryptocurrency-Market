@@ -729,7 +729,6 @@ Users should conduct independent research before making financial decisions.
 
 **Technologies:** Python | Pandas | NumPy | Plotly | Streamlit
 
-**Repository:** Add your GitHub repository URL here.
 
 ---
 
